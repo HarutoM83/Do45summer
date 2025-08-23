@@ -130,7 +130,6 @@ GameObject:
   - component: {fileID: 21855655}
   - component: {fileID: 21855654}
   - component: {fileID: 21855653}
-  - component: {fileID: 21855652}
   - component: {fileID: 21855651}
   m_Layer: 0
   m_Name: Sphere (7)
@@ -153,27 +152,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   nowPosi: 0
---- !u!135 &21855652
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 21855650}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &21855653
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -253,7 +231,6 @@ GameObject:
   - component: {fileID: 74535759}
   - component: {fileID: 74535758}
   - component: {fileID: 74535757}
-  - component: {fileID: 74535756}
   - component: {fileID: 74535760}
   m_Layer: 0
   m_Name: Sphere (18)
@@ -262,27 +239,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &74535756
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 74535755}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &74535757
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -500,7 +456,6 @@ GameObject:
   - component: {fileID: 290181422}
   - component: {fileID: 290181421}
   - component: {fileID: 290181420}
-  - component: {fileID: 290181419}
   - component: {fileID: 290181423}
   m_Layer: 0
   m_Name: Sphere (20)
@@ -509,27 +464,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &290181419
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 290181418}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &290181420
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -760,7 +694,6 @@ GameObject:
   - component: {fileID: 334758297}
   - component: {fileID: 334758296}
   - component: {fileID: 334758295}
-  - component: {fileID: 334758294}
   - component: {fileID: 334758298}
   m_Layer: 0
   m_Name: Sphere (17)
@@ -769,27 +702,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &334758294
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 334758293}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &334758295
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -883,7 +795,6 @@ GameObject:
   - component: {fileID: 368376666}
   - component: {fileID: 368376665}
   - component: {fileID: 368376664}
-  - component: {fileID: 368376663}
   - component: {fileID: 368376667}
   m_Layer: 0
   m_Name: Sphere (13)
@@ -892,27 +803,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &368376663
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 368376662}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &368376664
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1127,7 +1017,6 @@ GameObject:
   - component: {fileID: 499777219}
   - component: {fileID: 499777218}
   - component: {fileID: 499777217}
-  - component: {fileID: 499777216}
   - component: {fileID: 499777220}
   m_Layer: 0
   m_Name: Sphere (4)
@@ -1136,27 +1025,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &499777216
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 499777215}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &499777217
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1250,7 +1118,6 @@ GameObject:
   - component: {fileID: 529124653}
   - component: {fileID: 529124652}
   - component: {fileID: 529124651}
-  - component: {fileID: 529124650}
   - component: {fileID: 529124654}
   m_Layer: 0
   m_Name: Plalyer
@@ -1259,27 +1126,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!65 &529124650
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 529124649}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &529124651
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1581,7 +1427,6 @@ GameObject:
   - component: {fileID: 882851043}
   - component: {fileID: 882851042}
   - component: {fileID: 882851041}
-  - component: {fileID: 882851040}
   - component: {fileID: 882851039}
   m_Layer: 0
   m_Name: Sphere (8)
@@ -1604,27 +1449,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   nowPosi: 0
---- !u!135 &882851040
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 882851038}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &882851041
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1704,7 +1528,6 @@ GameObject:
   - component: {fileID: 992069859}
   - component: {fileID: 992069858}
   - component: {fileID: 992069857}
-  - component: {fileID: 992069856}
   - component: {fileID: 992069860}
   m_Layer: 0
   m_Name: Sphere (11)
@@ -1713,27 +1536,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &992069856
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 992069855}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &992069857
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1827,7 +1629,6 @@ GameObject:
   - component: {fileID: 1015653635}
   - component: {fileID: 1015653634}
   - component: {fileID: 1015653633}
-  - component: {fileID: 1015653632}
   - component: {fileID: 1015653631}
   m_Layer: 0
   m_Name: Sphere
@@ -1850,27 +1651,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   nowPosi: 0
---- !u!135 &1015653632
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1015653630}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1015653633
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1950,7 +1730,6 @@ GameObject:
   - component: {fileID: 1129547565}
   - component: {fileID: 1129547564}
   - component: {fileID: 1129547563}
-  - component: {fileID: 1129547562}
   - component: {fileID: 1129547566}
   m_Layer: 0
   m_Name: Sphere (22)
@@ -1959,27 +1738,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1129547562
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1129547561}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1129547563
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2073,7 +1831,6 @@ GameObject:
   - component: {fileID: 1176990510}
   - component: {fileID: 1176990509}
   - component: {fileID: 1176990508}
-  - component: {fileID: 1176990507}
   - component: {fileID: 1176990511}
   m_Layer: 0
   m_Name: Sphere (14)
@@ -2082,27 +1839,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1176990507
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1176990506}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1176990508
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2196,7 +1932,6 @@ GameObject:
   - component: {fileID: 1180844726}
   - component: {fileID: 1180844725}
   - component: {fileID: 1180844724}
-  - component: {fileID: 1180844723}
   - component: {fileID: 1180844727}
   m_Layer: 0
   m_Name: Sphere (10)
@@ -2205,27 +1940,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1180844723
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1180844722}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1180844724
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2319,7 +2033,6 @@ GameObject:
   - component: {fileID: 1254186002}
   - component: {fileID: 1254186001}
   - component: {fileID: 1254186000}
-  - component: {fileID: 1254185999}
   - component: {fileID: 1254186003}
   m_Layer: 0
   m_Name: Sphere (12)
@@ -2328,27 +2041,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1254185999
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1254185998}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1254186000
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2442,7 +2134,6 @@ GameObject:
   - component: {fileID: 1433327856}
   - component: {fileID: 1433327855}
   - component: {fileID: 1433327854}
-  - component: {fileID: 1433327853}
   - component: {fileID: 1433327852}
   m_Layer: 0
   m_Name: Sphere (6)
@@ -2465,27 +2156,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   radius: 0.5
   nowPosi: 0
---- !u!135 &1433327853
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1433327851}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1433327854
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2565,7 +2235,6 @@ GameObject:
   - component: {fileID: 1457942369}
   - component: {fileID: 1457942368}
   - component: {fileID: 1457942367}
-  - component: {fileID: 1457942366}
   - component: {fileID: 1457942370}
   m_Layer: 0
   m_Name: Sphere (19)
@@ -2574,27 +2243,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1457942366
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1457942365}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1457942367
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2688,7 +2336,6 @@ GameObject:
   - component: {fileID: 1488773929}
   - component: {fileID: 1488773928}
   - component: {fileID: 1488773927}
-  - component: {fileID: 1488773926}
   - component: {fileID: 1488773930}
   m_Layer: 0
   m_Name: Sphere (2)
@@ -2697,27 +2344,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1488773926
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1488773925}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1488773927
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2811,7 +2437,6 @@ GameObject:
   - component: {fileID: 1551456693}
   - component: {fileID: 1551456692}
   - component: {fileID: 1551456691}
-  - component: {fileID: 1551456690}
   - component: {fileID: 1551456694}
   m_Layer: 0
   m_Name: Sphere (5)
@@ -2820,27 +2445,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1551456690
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551456689}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1551456691
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2934,7 +2538,6 @@ GameObject:
   - component: {fileID: 1568788524}
   - component: {fileID: 1568788523}
   - component: {fileID: 1568788522}
-  - component: {fileID: 1568788521}
   - component: {fileID: 1568788525}
   m_Layer: 0
   m_Name: Sphere (23)
@@ -2943,27 +2546,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1568788521
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1568788520}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1568788522
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3057,7 +2639,6 @@ GameObject:
   - component: {fileID: 1594856847}
   - component: {fileID: 1594856846}
   - component: {fileID: 1594856845}
-  - component: {fileID: 1594856844}
   - component: {fileID: 1594856848}
   m_Layer: 0
   m_Name: Sphere (3)
@@ -3066,27 +2647,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1594856844
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1594856843}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1594856845
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3180,7 +2740,6 @@ GameObject:
   - component: {fileID: 1850383585}
   - component: {fileID: 1850383584}
   - component: {fileID: 1850383583}
-  - component: {fileID: 1850383582}
   - component: {fileID: 1850383586}
   m_Layer: 0
   m_Name: Sphere (24)
@@ -3189,27 +2748,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1850383582
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1850383581}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1850383583
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3303,7 +2841,6 @@ GameObject:
   - component: {fileID: 1852277647}
   - component: {fileID: 1852277646}
   - component: {fileID: 1852277645}
-  - component: {fileID: 1852277644}
   - component: {fileID: 1852277648}
   m_Layer: 0
   m_Name: Sphere (1)
@@ -3312,27 +2849,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1852277644
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1852277643}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1852277645
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3426,7 +2942,6 @@ GameObject:
   - component: {fileID: 1962815335}
   - component: {fileID: 1962815334}
   - component: {fileID: 1962815333}
-  - component: {fileID: 1962815332}
   - component: {fileID: 1962815336}
   m_Layer: 0
   m_Name: Sphere (9)
@@ -3435,27 +2950,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1962815332
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1962815331}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1962815333
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3549,7 +3043,6 @@ GameObject:
   - component: {fileID: 1988954165}
   - component: {fileID: 1988954164}
   - component: {fileID: 1988954163}
-  - component: {fileID: 1988954162}
   - component: {fileID: 1988954166}
   m_Layer: 0
   m_Name: Sphere (16)
@@ -3558,27 +3051,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &1988954162
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1988954161}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1988954163
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3672,7 +3144,6 @@ GameObject:
   - component: {fileID: 2028529316}
   - component: {fileID: 2028529315}
   - component: {fileID: 2028529314}
-  - component: {fileID: 2028529313}
   - component: {fileID: 2028529317}
   m_Layer: 0
   m_Name: Sphere (15)
@@ -3681,27 +3152,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &2028529313
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2028529312}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &2028529314
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3795,7 +3245,6 @@ GameObject:
   - component: {fileID: 2083628041}
   - component: {fileID: 2083628040}
   - component: {fileID: 2083628039}
-  - component: {fileID: 2083628038}
   - component: {fileID: 2083628042}
   m_Layer: 0
   m_Name: Sphere (21)
@@ -3804,27 +3253,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!135 &2083628038
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2083628037}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &2083628039
 MeshRenderer:
   m_ObjectHideFlags: 0
