@@ -30,11 +30,26 @@ public class Player : MonoBehaviour
         transform.Rotate(0f, yaw * rotationSpeed * Time.deltaTime, 0f);
 
         // 前進・後退（W/S）
+        Vector3 moveDirection = Vector3.zero;
+
+        // Wで前進
         if (Input.GetKey(KeyCode.W))
-            transform.position += transform.forward * moveSpeed * Time.deltaTime;
+        {
+            moveDirection = transform.forward; // 現在の向きで進む
+        }
+        // Sで後退
         if (Input.GetKey(KeyCode.S))
-            transform.position -= transform.forward * moveSpeed * Time.deltaTime;
+        {
+            moveDirection = -transform.forward; // 現在の向きで後退
+        }
+
+        // 前進・後退を実行
+        if (moveDirection != Vector3.zero)
+        {
+            transform.position += moveDirection * moveSpeed * Time.deltaTime;
+        }
     }
+
 
     void HandleLockOn()
     {
